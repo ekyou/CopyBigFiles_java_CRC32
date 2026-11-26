@@ -5,7 +5,6 @@ import java.nio.file.*;
 import java.util.zip.CRC32;
 import java.util.zip.Checksum;
 
-
 /**
  * Утилита для копирования больших файлов с использованием NIO FileChannel и ByteBuffer.
  * Предоставляет функциональность для копирования с отображением прогресса и проверкой целостности.
